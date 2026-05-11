@@ -1,0 +1,35 @@
+{
+  "name": "HOME PORTAL",
+  "items": [
+    {
+      "name": "🍿 Атодо",
+      "type": "link",
+      "url": "http://atodo.pro",
+      "icon": "https://cdn-icons-png.flaticon.com/512/833/833314.png"
+    },
+    {
+      "name": "📺 ТВ (IPTV)",
+      "type": "link",
+      "url": "https://msx.benzac.de/iptv/",
+      "icon": "https://cdn-icons-png.flaticon.com/512/1046/1046857.png"
+    },
+    {
+      "name": "🎬 Фильмы",
+      "type": "link",
+      "url": "https://msx.benzac.de/movie/",
+      "icon": "https://cdn-icons-png.flaticon.com/512/777/777242.png"
+    },
+    {
+      "name": "📹 YouTube",
+      "type": "link",
+      "url": "https://youtube.com/tv",
+      "icon": "https://cdn-icons-png.flaticon.com/512/1384/1384060.png"
+    },
+    {
+      "name": "⚙️ Настройки MSX",
+      "type": "link",
+      "url": "msx://settings",
+      "icon": "https://cdn-icons-png.flaticon.com/512/2099/2099058.png"
+    }
+  ]
+}
